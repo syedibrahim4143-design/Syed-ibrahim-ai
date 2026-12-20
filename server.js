@@ -4,7 +4,7 @@ const rateLimit = require("express-rate-limit");
 const app = express();
 app.set("trust proxy", 1);
 app.use(express.json({ limit: "50kb" }));
-app.use(express.static("public"));
+app.use(express.static("Public"));
 
 const KEY = process.env.GEMINI_API_KEY;
 const MODEL = "gemini-flash-latest";
